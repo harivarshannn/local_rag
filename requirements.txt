@@ -1,0 +1,6 @@
+faiss-cpu
+pypdf2
+numpy
+sentence-transformers
+openai
+ollama
